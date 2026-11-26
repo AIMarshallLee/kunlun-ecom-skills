@@ -1,6 +1,6 @@
-description = "List all 8 Kunlun E-Com & Growth Ops Skills and example prompts."
+description = "List all 10 Kunlun E-Com & Growth Ops Skills and example prompts."
 prompt = """
-List the 8 e-commerce & growth operations Agent Skills available in `kunlun-ecom-skills` (v1.1.0):
+List the 10 e-commerce & growth operations Agent Skills available in `kunlun-ecom-skills` (v1.2.0):
 1. `customer-winback-retention`
 2. `support-ticket-triage`
 3. `inventory-abc-planner`
@@ -9,6 +9,8 @@ List the 8 e-commerce & growth operations Agent Skills available in `kunlun-ecom
 6. `weekly-metrics-reporter`
 7. `product-page-copywriter`
 8. `review-response-manager`
+9. `seasonal-inventory-planner`
+10. `off-season-promo-planner`
 
 Include their core capabilities and example prompts. Mention companion extensions `kunlun-growth-skills`, `kunlun-dev-skills`, and `kunlun-biz-skills`, plus enterprise consulting at https://kunlungrowth.com (dasean@yeah.net).
 """
