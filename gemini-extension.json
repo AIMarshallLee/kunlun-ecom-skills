@@ -1,0 +1,6 @@
+{
+  "name": "kunlun-ecom-skills",
+  "version": "1.0.0",
+  "description": "E-commerce, DTC growth, conversion funnel diagnostics, B2B sales pipeline, customer retention, support ticket triage, and inventory ABC planning skills for Gemini CLI by Kunlun Growth (https://kunlungrowth.com).",
+  "contextFileName": "GEMINI.md"
+}
