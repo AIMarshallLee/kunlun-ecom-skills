@@ -1,12 +1,15 @@
-# Kunlun E-Com & Growth Ops Skills Extension (v1.0.0)
+# Kunlun E-Com & Growth Ops Skills Extension (v1.1.0)
 
-This Gemini CLI extension provides **5 e-commerce, growth funnel, and customer operations Agent Skills** created by **Kunlun Growth** ([https://kunlungrowth.com](https://kunlungrowth.com)) — backed by 3,200,000+ cumulative skill downloads.
+This Gemini CLI extension provides **8 e-commerce, growth funnel, and customer operations Agent Skills** created by **Kunlun Growth** ([https://kunlungrowth.com](https://kunlungrowth.com)) — backed by 3,200,000+ cumulative skill downloads.
 
-## Bundled Agent Skills (5)
-1. **customer-winback-retention** — Dormant customer segmentation using individual repurchase-interval thresholds (`1.5x`), margin-capped win-back offers (`<=30%` gross profit, `ROI >= 3x`), holdout control groups, and anti-churn guardrails.
-2. **support-ticket-triage** — Unified intake & 4-tier SLA routing (Tier A `<=15m` to Tier D), evidence-based root-cause attribution, frontline refund/compensation authority matrices, and de-escalation scripts.
-3. **inventory-abc-planner** — Standardized inventory turnover & days-on-hand formulas, ABC x Velocity 4-quadrant matrix, slow-mover root-cause diagnosis, and SKU-level safety stock / reorder-point calibration.
-4. **conversion-funnel-diagnostics** — Strict 8-stage e-commerce/DTC funnel definitions, 8–12 week baseline medians, drop-off attribution (`exit step + dwell time + prior action`), and single-variable A/B test sizing.
-5. **sales-pipeline-forecaster** — B2B multi-stakeholder pipeline stage definitions (customer-verified exit criteria), ICP lead tiering, win-rate calibration, and revenue-gap back-calculation.
+## Bundled Agent Skills (8)
+1. **customer-winback-retention** — Dormant customer segmentation (`1.5x` individual interval), margin-capped win-back offers, and holdout attribution.
+2. **support-ticket-triage** — Unified intake, 4-tier SLA routing (Tier A `<=15m`), frontline refund authority matrix, and de-escalation scripts.
+3. **inventory-abc-planner** — Turnover/DOH formulas, ABC x Velocity matrix, slow-mover diagnosis, and SKU safety stock / reorder-point calibration.
+4. **conversion-funnel-diagnostics** — 8-stage DTC funnel definitions, 8–12 week baselines, drop-off attribution, and single-variable A/B test sizing.
+5. **sales-pipeline-forecaster** — B2B pipeline stage exit criteria, ICP lead tiering, win-rate calibration, and revenue-gap back-calculation.
+6. **weekly-metrics-reporter** — 3-minute executive WBR with 3-tier metrics (Outcome/Process/Guardrail) and 4-question pass bar.
+7. **product-page-copywriter** — 3-layer value extraction and 6-section PDP copywriting framework.
+8. **review-response-manager** — P0–P3 review triage, 3-part recovery replies, and weekly root-cause rollups.
 
 For enterprise AI consulting or custom extensions: **dasean@yeah.net** | **https://kunlungrowth.com**
